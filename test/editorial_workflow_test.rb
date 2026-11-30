@@ -124,6 +124,9 @@ checks = {
   },
   "3. Approved issues build in separate archives without changing source" => lambda {
     fixture do |root, site|
+      # Keep these sample issues inside the feed's latest-entry limit as the real archive grows.
+      FileUtils.rm_rf(File.join(root, "_posts"))
+      FileUtils.mkdir_p(File.join(root, "_posts"))
       path = issue(root, "Approved psychosis fixture", body: "PSYCHOSIS_APPROVED_SENTINEL",
                    generation: { "model" => "recorded-model", "model_family" => "Recorded family",
                                  "generation_date" => Date.new(2019, 12, 31) })
