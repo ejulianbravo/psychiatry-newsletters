@@ -4,9 +4,9 @@ title: "The ingredients of psychosis care: medication, stability, and rapport"
 date: 2026-11-30
 newsletter: psychosis-psychoeducation
 description: "Medication, stable housing and basic needs, and a trusting relationship: foundations of psychosis care."
-editorial_status: approved
+editorial_status: published
 approved: true
-published: false
+published: true
 ai_generation:
   provider: OpenAI
   model: gpt-6.1-sol
