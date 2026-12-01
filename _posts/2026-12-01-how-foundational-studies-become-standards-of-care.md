@@ -3,9 +3,9 @@ layout: newsletter-issue
 title: How foundational studies become standards of care
 date: '2026-12-01'
 newsletter: landmark-psychiatry-papers
-editorial_status: approved
+editorial_status: published
 approved: true
-published: false
+published: true
 description: How foundational trials, stronger comparisons and subsequent research
   contribute to standards of care in schizophrenia, depression and childhood ADHD.
 ai_generation:
