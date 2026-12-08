@@ -4,9 +4,9 @@ title: "Combining and switching treatments for depression"
 date: 2026-12-08
 newsletter: landmark-psychiatry-papers
 description: "Keller, TADS and STAR*D: three landmark trials that made treatment strategy a testable question."
-editorial_status: approved
+editorial_status: published
 approved: true
-published: false
+published: true
 ai_generation:
   provider: OpenAI
   model: gpt-6.1-sol
