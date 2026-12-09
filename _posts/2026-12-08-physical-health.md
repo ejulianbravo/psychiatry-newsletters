@@ -4,9 +4,9 @@ title: "Physical health deserves a treatment plan too"
 date: 2026-12-08
 newsletter: psychosis-psychoeducation
 description: "Three influential trials on metabolic side effects, sustained support to stop smoking, and the limits of lifestyle education."
-editorial_status: approved
+editorial_status: published
 approved: true
-published: false
+published: true
 ai_generation:
   provider: OpenAI
   model: gpt-6.1-sol
