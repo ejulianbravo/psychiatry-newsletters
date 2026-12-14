@@ -4,9 +4,9 @@ title: "Preventing the next bipolar episode"
 date: 2026-12-14
 newsletter: landmark-psychiatry-papers
 description: "Lithium, divalproex, and the evidence needed to judge maintenance treatment."
-editorial_status: approved
+editorial_status: published
 approved: true
-published: false
+published: true
 ai_generation:
   provider: OpenAI
   model: gpt-6.1-sol
