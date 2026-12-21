@@ -3,9 +3,9 @@ layout: newsletter-issue
 newsletter: psychosis-psychoeducation
 title: "Preventing setbacks without losing sight of the person"
 date: 2026-12-21
-editorial_status: approved
+editorial_status: published
 approved: true
-published: false
+published: true
 ai_generation:
   provider: OpenAI
   model: gpt-6.1-sol
