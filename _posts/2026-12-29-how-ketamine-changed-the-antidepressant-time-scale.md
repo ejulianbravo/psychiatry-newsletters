@@ -4,9 +4,9 @@ newsletter: landmark-psychiatry-papers
 title: "How ketamine changed the antidepressant time scale"
 date: 2026-12-29
 description: "Three foundational ketamine trials, from an unexpected clinical signal to a stronger test of rapid antidepressant efficacy."
-editorial_status: approved
+editorial_status: published
 approved: true
-published: false
+published: true
 ai_generation:
   provider: OpenAI
   model: gpt-6.1-sol
