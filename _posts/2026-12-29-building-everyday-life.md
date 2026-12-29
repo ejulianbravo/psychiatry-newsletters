@@ -4,9 +4,9 @@ newsletter: psychosis-psychoeducation
 title: "Making room for an ordinary life"
 date: 2026-12-29
 description: "Three influential trials on daily functioning, social participation, and practical help to find work."
-editorial_status: approved
+editorial_status: published
 approved: true
-published: false
+published: true
 ai_generation:
   provider: OpenAI
   model: gpt-6.1-sol
